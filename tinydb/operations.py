@@ -14,7 +14,7 @@ def delete(field):
     Delete a given field from the document.
     """
     def transform(doc):
-        del doc[field]
+        pass
 
     return transform
 
@@ -24,7 +24,7 @@ def add(field, n):
     Add ``n`` to a given field in the document.
     """
     def transform(doc):
-        doc[field] += n
+        pass
 
     return transform
 
@@ -34,7 +34,7 @@ def subtract(field, n):
     Subtract ``n`` to a given field in the document.
     """
     def transform(doc):
-        doc[field] -= n
+        pass
 
     return transform
 
@@ -43,10 +43,7 @@ def set(field, val):
     """
     Set a given field to ``val``.
     """
-    def transform(doc):
-        doc[field] = val
-
-    return transform
+    pass
 
 
 def increment(field):
@@ -54,7 +51,7 @@ def increment(field):
     Increment a given field in the document by 1.
     """
     def transform(doc):
-        doc[field] += 1
+        pass
 
     return transform
 
@@ -64,6 +61,6 @@ def decrement(field):
     Decrement a given field in the document by 1.
     """
     def transform(doc):
-        doc[field] -= 1
+        pass
 
     return transform
